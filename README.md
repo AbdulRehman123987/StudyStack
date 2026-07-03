@@ -52,7 +52,10 @@ StudyStack is made for:
 ## 👨‍💻 Developed By
 
 **Abdul Rehman**  
-Made with 
+
+- Made with ❤️ while learning Apollo GraphQL.
+
+- Feel free to ⭐ the repository if you found its useful!
 
 📫 Reach me:
 - LinkedIn:www.linkedin.com/in/abdul-rehman-693b2b280
